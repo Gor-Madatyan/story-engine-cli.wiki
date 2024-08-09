@@ -24,3 +24,7 @@ My-Story:
 
 You are able to choose only the name of your project and dialogs (the name of directory not **dialog.json**),
 the rest of entities have predefined names. 
+
+## See Also
+
+* [Core Entities](../Core-Entities) for detailed explanation of core entities (dialogs, configs) 
