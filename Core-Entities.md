@@ -61,3 +61,7 @@ or if all choices are mapped to `$END` config can be empty:
 <DialogConfig/>
 ```
 > Note: despite that `DialogConfig` tag is empty, you should necessarily define the config file and the tag within it.
+
+## See Also
+
+* [Directory Structure](./Story-Directory-Structure) for information about the directory structure of projects 
