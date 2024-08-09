@@ -10,7 +10,7 @@ Full usage documentation of this project is stored here, in wiki.
 
 ### Reading Order
 
-there is no strict reading order, but you can start from [Directory Structure](./Story-Directory-Structure) to understand high level story structure, and then read [Core Entities](./Core-Entities) to understand units of story in details.
+There is no strict reading order, but you can start from [Directory Structure](./Story-Directory-Structure) to understand high level story structure, and then read [Core Entities](./Core-Entities) to understand units of story in details.
 
 ## Download
 
