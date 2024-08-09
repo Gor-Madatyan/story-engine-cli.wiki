@@ -27,4 +27,4 @@ the rest of entities have predefined names.
 
 ## See Also
 
-* [Core Entities](../Core-Entities) for detailed explanation of core entities (dialogs, configs) 
+* [Core Entities](./Core-Entities) for detailed explanation of core entities (dialogs, configs) 
