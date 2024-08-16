@@ -20,7 +20,7 @@ Top-level config is a json file that defines the configuration of whole story, w
 In this page by saying dialog it is meant **dialog.json** not the directory.
 Dialog is a json file that defines the text and choices that will be shown to user,
 it is the main unit of story and has 2 mandatory properties, _**description**_ stores the text of dialog,
-_**choices**_ store all the possible choices for the text of dialog.
+_**choices**_ store all the possible choices for the text of dialog, it must contain **at least** one choice.
 
 > Note : instead of _**description**_ property
 > it also can be written _**desc**_ for brevity
